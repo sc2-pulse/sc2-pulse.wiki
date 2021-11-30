@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 * Follow [README](https://github.com/nephest/sc2-pulse/blob/master/README.md) instructions to set up your environment.
 
 ## How to
@@ -48,7 +48,7 @@ implements SlashCommand
 ```
 So here are the LadderCharacterDAO and PlayerCharacterSummaryDAO objects. DiscordBootstrap is just a utility class that we will use later. Let's implement the SlashCommand interface now.
 
-## generateCommandRequest()
+### generateCommandRequest()
 This is where you can define all variables, description, and name for your command. 
 ```java
 @Override
@@ -74,7 +74,7 @@ public ImmutableApplicationCommandRequest.Builder generateCommandRequest()
 ```
 The builder is pretty self-explanatory.
 
-## getCommandName()
+### getCommandName()
 ```java
 @Override
 public String getCommandName()
@@ -84,7 +84,7 @@ public String getCommandName()
 ```
 Just return the name from the generateCommandRequest method.
 
-## handle()
+### handle()
 This is where our business logic goes.
 ```java
 @Override
