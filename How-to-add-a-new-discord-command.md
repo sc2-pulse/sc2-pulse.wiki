@@ -147,7 +147,7 @@ We use discord embed here, but you can use plain text if you want, just use the 
 ### Enum arguments
 Most likely you will stumble upon some enums along the way. Here is an example for Region enum arguments.
 
-Define the arguments
+Defining the arguments
 ```java
 .addOption(ApplicationCommandOptionData.builder()
     .name("region")
@@ -158,7 +158,7 @@ Define the arguments
 ```
 Here we generate a predefined list of choices out of the Region enum, and we use the `getName` method to label the values. You should always convert enums to Strings because it's much more user-friendly than plain integers.
 
-Read the arguments 
+Reading the arguments 
 ```java
 Region region = DiscordBootstrap
     .getArgument(evt, "region", v->conversionService.convert(v.asString(), Region.class), Region.EU);
