@@ -164,3 +164,14 @@ Region region = DiscordBootstrap
     .getArgument(evt, "region", v->conversionService.convert(v.asString(), Region.class), Region.EU);
 ```
 Here we use the ConversionService to convert raw strings to enum objects, with EU region being the default value. You can add a conversion service to your command handler by using the qualifier `@Qualifier("mvcConversionService") ConversionService conversionService`(see reference implementation)
+
+### Streams
+Use [Streams](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/stream/Stream.html) to manipulate the collections of data in a declarative way
+```java
+List<PlayerCharacterSummary> summaries = summaryDAO
+    .find(characters.keySet().toArray(Long[]::new), OffsetDateTime.now().minusDays(depth)).stream()
+    .filter(s->race == null || s.getRace() == targetRace)
+    .sorted(Comparator.comparing(PlayerCharacterSummary::getRatingLast).reversed())
+    .limit(maxLines)
+    .collect(Collectors.toList());
+``` 
