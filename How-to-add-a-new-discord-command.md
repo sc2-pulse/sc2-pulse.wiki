@@ -1,5 +1,7 @@
 ## Requirements
 * Follow [README](https://github.com/nephest/sc2-pulse/blob/master/README.md) instructions to set up your environment.
+* SC2 Pulse uses [Discord4J](https://discord4j.com/), you might want to read the docs.
+* Create a test discord server, set the `discord.token` and `discord.guild`(test server id) application properties, and invite your bot to the test channel. This will allow you to instantly update the slash command definitions, which is great for tests.
 
 ## How to
 To create a new command you need to create a class that:
@@ -136,3 +138,29 @@ return evt.createFollowup()
     .withEmbeds(embed.build());
 ```
 We use discord embed here, but you can use plain text if you want, just use the `.withContent` method instead of `withEmbeds`. You **must** use evt.createFollowup() to begin your response.
+
+### Reference implementation
+* [Summary1v1SlashCommand](https://github.com/nephest/sc2-pulse/blob/1.31.0/src/main/java/com/nephest/battlenet/sc2/discord/event/Summary1v1SlashCommand.java)
+* [Summary1v1SlashCommandTest](https://github.com/nephest/sc2-pulse/blob/1.31.0/src/test/java/com/nephest/battlenet/sc2/discord/event/Summary1v1SlashCommandTest.java)
+
+## Tips
+### Enum arguments
+Most likely you will stumble upon some enums along the way. Here is an example for Region enum arguments.
+
+Define the arguments
+```java
+.addOption(ApplicationCommandOptionData.builder()
+    .name("region")
+    .description("Region filter")
+    .type(ApplicationCommandOption.Type.STRING.getValue())
+    .addAllChoices(DiscordBootstrap.generateChoices(conversionService, Region::getName, Region.values()))
+    .build())
+```
+Here we generate a predefined list of choices out of the Region enum, and we use the `getName` method to label the values. You should always convert enums to Strings because it's much more user-friendly than plain integers.
+
+Read the arguments 
+```java
+Region region = DiscordBootstrap
+    .getArgument(evt, "region", v->conversionService.convert(v.asString(), Region.class), Region.EU);
+```
+Here we use the ConversionService to convert raw strings to enum objects, with EU region being the default value. You can add a conversion service to your command handler by using the qualifier `@Qualifier("mvcConversionService") ConversionService conversionService`(see reference implementation)
