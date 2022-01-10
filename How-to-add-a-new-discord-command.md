@@ -140,8 +140,8 @@ return evt.createFollowup()
 We use discord embed here, but you can use plain text if you want, just use the `.withContent` method instead of `withEmbeds`. You **must** use evt.createFollowup() to begin your response.
 
 ### Reference implementation
-* [Summary1v1SlashCommand](https://github.com/nephest/sc2-pulse/blob/1.31.0/src/main/java/com/nephest/battlenet/sc2/discord/event/Summary1v1SlashCommand.java)
-* [Summary1v1SlashCommandTest](https://github.com/nephest/sc2-pulse/blob/1.31.0/src/test/java/com/nephest/battlenet/sc2/discord/event/Summary1v1SlashCommandTest.java)
+* [Summary1v1SlashCommand](https://github.com/nephest/sc2-pulse/blob/master/src/main/java/com/nephest/battlenet/sc2/discord/event/Summary1v1SlashCommand.java)
+* [Summary1v1SlashCommandTest](https://github.com/nephest/sc2-pulse/blob/master/src/test/java/com/nephest/battlenet/sc2/discord/event/Summary1v1SlashCommandTest.java)
 
 ## Tips
 ### Enum arguments
