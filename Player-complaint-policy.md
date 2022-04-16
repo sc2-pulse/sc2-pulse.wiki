@@ -6,7 +6,9 @@ I created this policy because the previous rules are not clear enough, so many p
 To be considered valid, report must contain **clear and undeniable evidence**. Undeniable evidence is the evidence that any person can verify with 100% certainty, meaning that "probably" and "most likely" is not good enough.
 Here is a list of examples of good evidence:
 * Links to replays from [drop.sc](https://drop.sc/). Replays must contain clear evidence of cheating, like **ridiculous APM**(10k+) for drop hacks or **blatant** map hacks.
-* Match history. There should be at least **3** series.
+* Match history. There should be at least **3** match series. Match series that do not comply with **all** the rules are considered invalid. 
+    **Player can instaleave all their games, this is not cheating.** On the other hand, player can play several games vs an instaleaver, 
+**it doesn't mean that such player is a cheater**. Cheating is a serious accusation, there should be 100% reliable evidence of cheating. In other words **1 or 2 suspicious series is not enough, there must be a systematic behavior, preferably vs accounts with a similar behavior**. 
     * 10+ games long
     * all games are 0-1 minutes long
     * the interval between games in a series is no more than 1-2 minutes
