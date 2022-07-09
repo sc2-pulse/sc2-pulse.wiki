@@ -30,6 +30,10 @@ Example: `=summary1v1({236695, 2918753}, 60)`
 `=summary1v1Clan(tag, region, depth, sortBy)`
 * `tag` Clan tag. Case sensitive. String.
 * `region` Clan region. Case insensitive. String.
+    * `EU`
+    * `US`
+    * `KR`
+    * `CN`
 * `depth` Summary depth, days. Integer.
 * `sortBy`Sorting options, descending order. Case insensitive. String.
     * `ID` character id
