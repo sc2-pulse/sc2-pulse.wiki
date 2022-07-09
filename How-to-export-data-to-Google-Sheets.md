@@ -17,7 +17,7 @@ function summary1v1Clan(tag, region, depth, sortBy = "id") {
 ```
 
 ## Import data from SC2 Pulse
-Now you can use the defined functions as regular formulas in sheets.
+Now you can use the defined functions as regular functions in sheets.
 
 ### summary1v1
 `=summary1v1(characterIds, depth)`
