@@ -9,11 +9,11 @@ Here is a list of examples of good evidence:
 * Links to credible sources where evidence resides(tl forums, etc.).
 * Match history. There should be at least **3** match series. Match series that do not comply with **all** the rules are considered invalid. 
     **Player can instaleave all their games, this is not cheating.** On the other hand, player can play several games vs an instaleaver, 
-**it doesn't mean that such player is a cheater**. Cheating is a serious accusation, there should be 100% reliable evidence of cheating. In other words **1 or 2 suspicious series is not enough, there must be a systematic behavior, preferably vs accounts with a similar behavior**. 
+**it doesn't mean that such player is a cheater**. Cheating is a serious accusation, there should be 100% reliable evidence of cheating. In other words **1 or 2 suspicious series is not enough, there must be a systematic behavior, preferably vs accounts with a similar behavior**. There should be a clear motive behind this, like reaching high MMR. 
     * 10+ games long
     * all games are 0-1 minutes long
     * the interval between games in a series is no more than 1-2 minutes
-    * each series must be played vs a distinct opponent, i. e. 3 series of 10+ games: 10+ games vs player a, 10+ vs b, 10+ vs c.
+    * if all series were played vs the same player/several players, then some series should have different results, i.e. 3 series if wins, and 2 series of losses
     * 80%+ of games in a series must have the same result/decision(win or loss)
 * Unreachable MMR for a region(8k+ for EU, etc,excluding 🐐)
 ## Secondary evidence
