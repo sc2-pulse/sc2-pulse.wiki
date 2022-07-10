@@ -7,8 +7,8 @@ You can't call library functions directly from your sheets, so you have to redef
 
 Add the following code in the Apps Script editor
 ```js
-function summary1v1(characterIds, depth) {
-  return SC2Pulse.summary1v1(characterIds, depth);
+function summary1v1(characterIds, depth, sortBy = "id") {
+  return SC2Pulse.summary1v1(characterIds, depth, sortBy);
 }
 
 function summary1v1Clan(tag, region, depth, sortBy = "id") {
@@ -20,9 +20,15 @@ function summary1v1Clan(tag, region, depth, sortBy = "id") {
 Now you can use the defined functions as regular functions in sheets.
 
 ### summary1v1
-`=summary1v1(characterIds, depth)`
+`=summary1v1(characterIds, depth, sortBy)`
 * `characterIds` Character ids(can be found in the url, `id` parameter). Int array.
 * `depth` Summary depth, days. Integer.
+* `sortBy`Sorting options, descending order. Case insensitive. String.
+    * `ID` character id
+    * `GAMES`
+    * `RATING_MAX`
+    * `RATING_AVG`
+    * `RATING_LAST`
 
 Example: `=summary1v1({236695, 2918753}, 60)`
 
@@ -40,6 +46,7 @@ Example: `=summary1v1({236695, 2918753}, 60)`
     * `GAMES`
     * `RATING_MAX`
     * `RATING_AVG`
+    * `RATING_LAST`
 
 Example: `=summary1v1Clan("Heroes", "EU", 30, "games")`
 
