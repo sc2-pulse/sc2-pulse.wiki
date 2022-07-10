@@ -21,8 +21,8 @@ Now you can use the defined functions as regular functions in sheets.
 
 ### summary1v1
 `=summary1v1(characterIds, depth, sortBy)`
-* `characterIds` Character ids(can be found in the url, `id` parameter). Int array.
-* `depth` Summary depth, days. Integer.
+* `characterIds` Character ids. Int array. Can be found in URL, for example `https://www.nephest.com/sc2/?type=character&id=236695&m=1#player-stats-mmr`, copy the `id` parameter, in this case the id is `236695`.
+* `depth` Summary depth, days. Integer. Max value: 120.
 * `sortBy`Sorting options, descending order. Case insensitive. String.
     * `ID` character id
     * `GAMES`
@@ -40,7 +40,7 @@ Example: `=summary1v1({236695, 2918753}, 60)`
     * `US`
     * `KR`
     * `CN`
-* `depth` Summary depth, days. Integer.
+* `depth` Summary depth, days. Integer. Max value: 120.
 * `sortBy`Sorting options, descending order. Case insensitive. String.
     * `ID` character id
     * `GAMES`
