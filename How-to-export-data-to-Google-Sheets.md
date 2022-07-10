@@ -7,11 +7,11 @@ You can't call library functions directly from your sheets, so you have to redef
 
 Add the following code in the Apps Script editor
 ```js
-function summary1v1(characterIds, depth, sortBy = "id") {
+function summary1v1(characterIds, depth, sortBy = "rating_last") {
   return SC2Pulse.summary1v1(characterIds, depth, sortBy);
 }
 
-function summary1v1Clan(tag, region, depth, sortBy = "id") {
+function summary1v1Clan(tag, region, depth, sortBy = "rating_last") {
   return SC2Pulse.summary1v1Clan(tag, region, depth, sortBy);
 }
 ```
