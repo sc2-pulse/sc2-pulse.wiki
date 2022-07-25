@@ -32,7 +32,7 @@ https://www.nephest.com/sc2/api/character/236695/summary/1v1/120
 This pulls 1v1 summary of profile 236695, 120 days depth.
 
 ## Data mapper
-You want to transform your data into a single line of text. The esiest way to do it is to apply a chain of `.map().join()` functions.
+You want to transform your data into a single line of text. The easiest way to do it is to apply a chain of `.map().join()` functions.
 
 ### map()
 Here you can define format and data you want to show
