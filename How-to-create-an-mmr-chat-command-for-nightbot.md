@@ -48,7 +48,7 @@ Available fields:
 
 Example:
 ```js
-.map(s=>`${s.race.toLowerCase()}: ${s.ratingLast}, ${s.ratingAvg} avg, ${s.games} games, ${globalRankLast} rank`)
+.map(s=>`${s.race.toLowerCase()}: ${s.ratingLast}, ${s.ratingAvg} avg, ${s.games} games, ${s.globalRankLast} rank`)
 ```
 This function maps SC2 Pulse data to a string like
 ```
