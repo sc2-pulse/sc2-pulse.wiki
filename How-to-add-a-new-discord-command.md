@@ -7,7 +7,7 @@
 To create a new command you need to create a class that:
 * located at `src/main/java/com/nephest/battlenet/sc2/discord/event`
 * implements [SlashCommand](https://github.com/nephest/sc2-pulse/blob/1.31.0/src/main/java/com/nephest/battlenet/sc2/discord/event/SlashCommand.java) interface
-* is annotated with `@Component` and `@ConditionalOnProperty(prefix = "discord", name = "token")` annotations
+* is annotated with `@Component` annotation
 
 ## Example
 Lets say we want to create a generic command that will print a brief profile summary. Here is a step by step guide:
@@ -25,7 +25,6 @@ We found what we were looking for, now it's time to create our slash command. We
 Here is how our class will look like:
 ```java
 @Component
-@ConditionalOnProperty(prefix = "discord", name = "token")
 public class Summary1v1SlashCommand
 implements SlashCommand
 {
