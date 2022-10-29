@@ -15,6 +15,7 @@ Here is a list of examples of good evidence:
     * the interval between games in a series is no more than 1-2 minutes
     * if all series were played vs the same player/several players, then some series should have different results, i.e. 3 series if wins, and 2 series of losses
     * 80%+ of games in a series must have the same result/decision(win or loss)
+    * most of the games are played against other cheaters/suspicious accounts, preferable at different time of the day, i.e. match history looks legit, there are no clear win/loss series, but all games are played against cheaters nonetheless.
 * Unreachable MMR for a region(8k+ for EU, etc,excluding 🐐)
 ## Secondary evidence
 Secondary evidence is evidence that is not good enough to be primary evidence but can support the primary evidence to increase its weight.
