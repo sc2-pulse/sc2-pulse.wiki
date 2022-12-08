@@ -51,5 +51,7 @@ Example: `=summary1v1({236695, 2918753}, 60)`
 Example: `=summary1v1Clan("Heroes", "EU", 30, "games")`
 
 ## Misc
+* [COUNTIF](https://support.google.com/docs/answer/3093480)
+* [Conditional formatting](https://support.google.com/docs/answer/78413)
 * Live example: https://docs.google.com/spreadsheets/d/15SRUDoxjLclBZMY-TZs_yUnZnI9M4-ZesXhf_BEE66E/edit#gid=0
 * Google sets quotas for Apps Script libraries, so it may take up to 10 seconds to load the data. The delay is on Google's side.
