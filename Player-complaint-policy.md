@@ -25,5 +25,5 @@ Examples:
     * Many games played in a short period of time
 * Plays in a team with other confirmed cheaters
 * Bad reputation
-* Links to a video(twitch clips, youtube, etc) of a big streamer. A good example is drop hackers.
+* Links to a video(twitch clips, youtube, etc) of a big streamer. A good example is drop hackers. Please provide links with timecodes and brief descriptions of  what to look for.
 * Public report. To create a public report you have to be logged in via bnet. Your btag will be linked to the report.
