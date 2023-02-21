@@ -5,7 +5,7 @@ I created this policy because the previous rules are not clear enough, so many p
 ## Primary evidence
 To be considered valid, report must contain **clear and undeniable evidence**. Undeniable evidence is the evidence that any person can verify with 100% certainty, meaning that "probably" and "most likely" is not good enough. The evidence must be clear and easily verifiable, you can't say "I guarantee this guy is a hacker", or "Everybody knows he is a hacker". This can be used as a secondary evidence, but it has no power without the actual primary evidence.  
 Here is a list of examples of good evidence:
-* Links to replays from [drop.sc](https://drop.sc/). Replays must contain clear evidence of cheating, like **ridiculous APM**(10k+) for drop hacks or **blatant** map hacks.
+* Links to replays from [drop.sc](https://drop.sc/). Replays must contain clear evidence of cheating, like **ridiculous APM**(10k+) for drop hacks or **blatant** map hacks. Please provide time marks with a brief description of what to look for.
 * Links to credible sources where evidence resides(tl forums, etc.).
 * Match history. There should be at least **3** match series. Match series that do not comply with **all** the rules are considered invalid. 
     **Player can instaleave all their games, this is not cheating.** On the other hand, player can play several games vs an instaleaver, 
